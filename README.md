@@ -74,16 +74,29 @@ El repositorio ya clonado tiene configurado `origin`; no hace falta ejecutar `gi
 
 ## Capturas para la entrega
 
-Guarda tus capturas reales en `assets/screenshots/` e insértalas aquí para que formen parte del README publicado. No incluyas contraseñas, tokens ni datos personales sensibles.
+Las siguientes capturas documentan la consulta inicial, los archivos, la ejecución y el repositorio:
 
-| Captura sugerida | Qué debe mostrar |
-| --- | --- |
-| `01-copilot.png` | Copilot activo en VS Code y la solicitud usada para generar o revisar el ejemplo. |
-| `02-archivos.png` | El proyecto abierto en VS Code con el script y `products.csv`. |
-| `03-ejecucion.png` | La terminal ejecutando el script y las recomendaciones impresas. |
-| `04-github.png` | El repositorio en GitHub con los archivos subidos. |
+### 1. Consulta inicial en Copilot
 
-Para insertar una captura, agrega en esta sección una línea como `![Ejecución del sistema](assets/screenshots/03-ejecucion.png)` después de copiar tu imagen a esa ruta. Las capturas son evidencia personal: tómala en tu propio VS Code y en tu cuenta de GitHub.
+![Consulta inicial sobre la actividad](assets/screenshots/01-copilot.PNG)
+
+Esta imagen muestra la consulta inicial sobre la actividad. Si la evaluación pide evidencia de que Copilot generó o revisó el código, añade también una captura de esa conversación específica.
+
+### 2. Código y datos de prueba
+
+![Código del sistema de recomendación en VS Code](assets/screenshots/02-codigo.PNG)
+
+![Productos de ejemplo en el archivo CSV](assets/screenshots/02-datos.PNG)
+
+### 3. Ejecución del programa
+
+![Ejecución del recomendador en la terminal](assets/screenshots/03-ejecucion.PNG)
+
+### 4. Repositorio en GitHub
+
+![Repositorio AI_Project con los archivos publicados](assets/screenshots/04-github.PNG)
+
+Las capturas son evidencia del proceso; revisa que no muestren contraseñas, tokens ni datos personales sensibles.
 
 ## Entrega
 
